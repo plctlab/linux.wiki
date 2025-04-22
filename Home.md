@@ -34,7 +34,7 @@ Notes:
 | DMA            |                      |                    |            |                             |          |
 | USB            | Apr/21/2024          | Under Review       | [v1][c5]   |                             | Mainly dts modification |
 
-[c1]: https://lore.kernel.org/all/tencent_D1180541B4B31C0371DB634A42681A5BF809@qq.com/
+[c1]: https://lore.kernel.org/linux-riscv/tencent_22BA0425B4DF1CA1713B62E4423C1BFBF809@qq.com/
 [c2]: https://lore.kernel.org/linux-riscv/20250415-b4-k230-clk-v6-0-7fd89f427250@zohomail.com/
 [c3]: https://lore.kernel.org/linux-riscv/20240924-k230-reset-v1-0-d0cdc11989eb@outlook.com/
 [c4]: https://lore.kernel.org/linux-riscv/20240926-k230-pinctrl-v2-0-a9a36fba4b34@163.com/

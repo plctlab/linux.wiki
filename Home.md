@@ -17,7 +17,7 @@ Notes:
 
 | Component      | Patch Submitted Date | Status             | Link       | In mainline since version x | Comments |
 |----------------|----------------------|--------------------|------------|-----------------------------|----------|
-| Minimal        | Oct/06/2023          | :clap:**Accepted** | [v8][c1]   |                             | On Conor's riscv-soc-for-next, will be pulled after some other basics such clocks/reset are accepted |
+| Minimal        | Oct/06/2023          | :clap:**Accepted** | [v8][c1]   |                             | [1/6] & [6/6] are now on the master. Others are on Conor's riscv-soc-for-next, will be pulled after some other basics such clocks/reset are accepted |
 | GPIO           |                      |                    |            |                             |          |
 | Clock          | Apr/15/2025          | Under Review       | [v6][c2]   |                             |          |
 | Reset          | May/07/2025          | Under Review       | [v3][c3]   |                             |          |

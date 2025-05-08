@@ -1,8 +1,8 @@
 Welcome to the PLCT-lab linux wiki!
 
-**This wiki will collect PLCT-lab activities related to Linux upstream.**
+**This wiki will collect Linux upstream activities maintained by PLCT-lab.**
 
-**[Last updated: Apr/22/2025]**
+**[Last updated: May/08/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -20,7 +20,7 @@ Notes:
 | Minimal        | Oct/06/2023          | :clap:**Accepted** | [v8][c1]   |                             | On Conor's riscv-soc-for-next, will be pulled after some other basics such clocks/reset are accepted |
 | GPIO           |                      |                    |            |                             |          |
 | Clock          | Apr/15/2025          | Under Review       | [v6][c2]   |                             |          |
-| Reset          | Apr/20/2025          | Under Review       | [v2][c3]   |                             |          |
+| Reset          | May/07/2025          | Under Review       | [v3][c3]   |                             |          |
 |Power Management|                      |                    |            |                             |          |
 | RTC            |                      |                    |            |                             |          |
 | Timer          |                      |                    |            |                             |          |
@@ -36,6 +36,6 @@ Notes:
 
 [c1]: https://lore.kernel.org/linux-riscv/tencent_22BA0425B4DF1CA1713B62E4423C1BFBF809@qq.com/
 [c2]: https://lore.kernel.org/linux-riscv/20250415-b4-k230-clk-v6-0-7fd89f427250@zohomail.com/
-[c3]: https://lore.kernel.org/linux-riscv/20250420-k230-reset-v2-0-f1b4a016e438@pigmoral.tech/
+[c3]: https://lore.kernel.org/linux-riscv/20250507-k230-reset-v3-0-c85240782ea5@pigmoral.tech/
 [c4]: https://lore.kernel.org/linux-riscv/20240926-k230-pinctrl-v2-0-a9a36fba4b34@163.com/
 [c5]: https://lore.kernel.org/linux-riscv/tencent_E9B853316D217B8D1E7CDF8288DA5E8ED908@qq.com/

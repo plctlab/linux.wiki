@@ -25,7 +25,7 @@ Notes:
 | RTC            |                      |                    |            |                             |          |
 | Timer          |                      |                    |            |                             |          |
 | Watchdog       |                      |                    |            |                             |          |
-| PinCtrl        | Sep/26/2024          | :clap:**Accepted** | [v2][c4]   | v6.13                       |          |
+| PinCtrl        | Sep/26/2024          | :clap:**Accepted** | [v2][c4]   | v6.13                       | [1/3] & [2/3] are now on the master, [3/3] i.e. the DTS part change will be PRed when depends are ready. |
 | SPI            |                      |                    |            |                             |          |
 | PWM            |                      |                    |            |                             |          |
 | I2C            |                      |                    |            |                             |          |

@@ -2,7 +2,7 @@ Welcome to the PLCT-lab linux wiki!
 
 **This wiki will collect Linux upstream activities maintained by PLCT-lab.**
 
-**[Last updated: Jun/25/2025]**
+**[Last updated: Jun/30/2025]**
 
 If you want to add something on this wiki or find something wrong on this wiki, please contact: Chen Wang <unicorn_wang@outlook.com>.
 
@@ -20,7 +20,7 @@ Notes:
 | Minimal        | Oct/06/2023          | :clap:**Accepted** | [v8][c1]   |                             | [1/6] & [6/6] are now on the master. Others are on Conor's riscv-soc-for-next, will be pulled after some other basics such clocks/reset are accepted |
 | GPIO           |                      |                    |            |                             |          |
 | Clock          | Apr/15/2025          | Under Review       | [v6][c2]   |                             |          |
-| Reset          | Jun/13/2025          | Under Review       | [v4][c3]   |                             |          |
+| Reset          | Jun/13/2025          | :clap:**Accepted** | [v4][c3]   |                             | applied on reset/next, will be pulled in 6.17 |
 |Power Management|                      |                    |            |                             |          |
 | RTC            |                      |                    |            |                             |          |
 | Timer          |                      |                    |            |                             |          |

@@ -1,5 +1,7 @@
 Welcome to the PLCT-lab linux wiki!
 
+**NOTE: This wiki is NO longer maintained since 2026!!!**
+
 **This wiki will collect Linux upstream activities maintained by PLCT-lab.**
 
 **[Last updated: Jul/31/2025]**
